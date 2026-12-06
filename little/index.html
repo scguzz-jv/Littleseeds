@@ -278,21 +278,9 @@
                 <div class="cal-sub-actions">
                     <a id="cal-btn-android" class="btn-main" href="https://calendar.google.com/calendar/u/0?cid=ZWI3YTBjYjIxNWRjZjM1ZmM0MTU4ZjE4MDc2ZmUwOWNhYjM4OGI5ZGVjMjdiNzY1MWJlMjIxYjNkZDllYzI0NkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t" target="_blank" rel="noopener noreferrer">🤖 Agregar en Android (Google Calendar)</a>
                     <a id="cal-btn-ios" class="btn-main" href="webcal://calendar.google.com/calendar/ical/eb7a0cb215dcf35fc4158f18076fe09cab388b9dec27b7651be221b3dd9ec246%40group.calendar.google.com/public/basic.ics">🍎 Agregar en iPhone / iPad (Apple Calendar)</a>
-                    <button type="button" class="btn-outline" onclick="copiarCalendario('id')">📋 Copiar ID del calendario</button>
-                    <button type="button" class="btn-outline" onclick="copiarCalendario('ics')">📋 Copiar enlace .ics (Outlook o computadora)</button>
                 </div>
                 <p class="cal-sub-note">Zona horaria: Guatemala (America/Guatemala).</p>
             </div>
-
-            <div class="filter-bar">
-                <button class="filter-chip active" data-trim="all" onclick="filterCalendar('all')">Todos</button>
-                <button class="filter-chip" data-trim="T1" onclick="filterCalendar('T1')">Trimestre I</button>
-                <button class="filter-chip" data-trim="T2" onclick="filterCalendar('T2')">Trimestre II</button>
-                <button class="filter-chip" data-trim="T3" onclick="filterCalendar('T3')">Trimestre III</button>
-            </div>
-            <div id="cal-sync-status" style="text-align: center; font-size: 12.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 18px;"></div>
-            <!-- Aquí se dibujan los eventos de CALENDARIO desde app.js -->
-            <div id="calendar-events-grid" class="grid-3"></div>
         </div>
     </section>
 
