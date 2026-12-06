@@ -78,15 +78,69 @@ const BLOG = [
 //     ]
 // },
 const AREAS = [
-    'Literature',
-    'Educación Física',
-    'Social Studies',
-    'Science',
-    'Matemática',
-    'Comunicación y Lenguaje L1',
-    'Medio Social y Natural',
-    'Formación Ciudadana',
-    'Expresión Artística'
+    {
+        name: 'Literature',
+        paragraphs: [
+            'En Colegio Integral La Arboleda cultivamos el gusto por la lectura en inglés desde los primeros grados de Primaria, acompañando a cada estudiante a descubrir historias, ampliar su vocabulario y desarrollar una comprensión lectora cada vez más fluida.',
+            'Mediante cuentos, lectura guiada, análisis de personajes y proyectos creativos, fortalecemos la pronunciación, el pensamiento crítico y la expresión oral y escrita en inglés de forma natural y segura.'
+        ]
+    },
+    {
+        name: 'Educación Física',
+        paragraphs: [
+            'En Colegio Integral La Arboleda promovemos el desarrollo físico integral, la salud y el disfrute del movimiento como parte esencial del crecimiento equilibrado en Primaria.',
+            'A través de circuitos motrices, juegos cooperativos y actividades deportivas al aire libre, los estudiantes fortalecen su coordinación, agilidad, resistencia y disciplina, practicando siempre el juego limpio y el trabajo en equipo.'
+        ]
+    },
+    {
+        name: 'Social Studies',
+        paragraphs: [
+            'En Colegio Integral La Arboleda abrimos una ventana al mundo en inglés para que cada estudiante comprenda su comunidad, su entorno geográfico y las distintas culturas con una mirada curiosa y respetuosa.',
+            'Mediante proyectos de investigación, mapas, relatos históricos y trabajo colaborativo (PBL), desarrollan pensamiento crítico, vocabulario académico bilingüe y conciencia de su papel activo dentro de la sociedad.'
+        ]
+    },
+    {
+        name: 'Science',
+        paragraphs: [
+            'En Colegio Integral La Arboleda transformamos la curiosidad natural de los niños en exploración científica en inglés, invitándolos a observar, formular preguntas y descubrir cómo funciona el mundo que los rodea.',
+            'A través de experimentos prácticos, observación directa y proyectos basados en retos reales, fortalecen el método científico, el razonamiento analítico y el cuidado responsable de la naturaleza.'
+        ]
+    },
+    {
+        name: 'Matemática',
+        paragraphs: [
+            'En Colegio Integral La Arboleda consolidamos el pensamiento lógico-matemático partiendo de la experiencia concreta hacia el razonamiento abstracto, brindando seguridad y claridad en cada etapa de Primaria.',
+            'Mediante resolución de problemas cotidianos, cálculo mental, geometría y retos aplicados en proyectos, los estudiantes fortalecen su concentración, precisión y confianza para encontrar soluciones creativas.'
+        ]
+    },
+    {
+        name: 'Comunicación y Lenguaje L1',
+        paragraphs: [
+            'En Colegio Integral La Arboleda acompañamos a cada estudiante a perfeccionar el dominio de su idioma materno, fortaleciendo la comprensión lectora fluida, la ortografía, la redacción estructurada y la escucha atenta.',
+            'A través de lectura comprensiva, talleres de escritura, exposiciones orales y diálogo respetuoso, los niños aprenden a organizar sus ideas con claridad y a expresarse con seguridad en distintos contextos.'
+        ]
+    },
+    {
+        name: 'Medio Social y Natural',
+        paragraphs: [
+            'En Colegio Integral La Arboleda integramos el conocimiento del entorno natural y la vida en comunidad para que los estudiantes comprendan cómo interactúan las personas, los seres vivos y el ambiente.',
+            'Mediante experiencias vivenciales, observación del entorno y proyectos participativos, desarrollan hábitos de cuidado personal, respeto por la naturaleza, identidad cultural y responsabilidad hacia su comunidad.'
+        ]
+    },
+    {
+        name: 'Formación Ciudadana',
+        paragraphs: [
+            'En Colegio Integral La Arboleda sembramos valores éticos sólidos que guían la convivencia diaria, formando niños y niñas empáticos, honestos, responsables y comprometidos con el bienestar común.',
+            'A través del diálogo, la resolución pacífica de conflictos, la participación activa y el liderazgo positivo en el aula, cada estudiante aprende a valorar la diversidad, ejercer sus deberes y derechos y convivir con respeto.'
+        ]
+    },
+    {
+        name: 'Expresión Artística',
+        paragraphs: [
+            'En Colegio Integral La Arboleda cultivamos la sensibilidad estética, la imaginación y la creatividad como lenguajes fundamentales para el desarrollo emocional e intelectual de nuestros estudiantes.',
+            'Mediante artes plásticas, música, teatro y expresión corporal, los niños exploran sus talentos, canalizan sus emociones con libertad y descubren el valor del esfuerzo creativo propio y compartido.'
+        ]
+    }
 ];
 
 // --------------------------------------------------------------------------
