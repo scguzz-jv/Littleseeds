@@ -78,14 +78,15 @@ const BLOG = [
 //     ]
 // },
 const AREAS = [
-    'Comunicación y Lenguaje',
-    'Matemáticas y Lógica',
-    'Inglés Bilingüe',
-    'Ciencias Naturales y Tecnología',
-    'STEAM y Robótica Inicial',
-    'Formación Ciudadana y Valores',
-    'Emprendimiento y Liderazgo',
-    'Educación Física y Arte'
+    'Literature',
+    'Educación Física',
+    'Social Studies',
+    'Science',
+    'Matemática',
+    'Comunicación y Lenguaje L1',
+    'Medio Social y Natural',
+    'Formación Ciudadana',
+    'Expresión Artística'
 ];
 
 // --------------------------------------------------------------------------
